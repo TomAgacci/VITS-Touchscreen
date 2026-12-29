@@ -1,3 +1,15 @@
+# MicroResistors™
+
+A transistor accepting ohm-level resistor chip which calculates to an accumulation like an abacus within the resistor array to a quantity relay.
+
+(C) Maximillian C Smith
+
+Licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+
+https://creativecommons.org/licenses/by-nc/4.0/
+
+------------------------------------------
+
 # VITS-Touchscreen
 Vibtration Interrupt Touch Screens.
 # MicroResistors™ VITS Encyclopedia
