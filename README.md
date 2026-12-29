@@ -2,6 +2,9 @@
 Vibtration Interrupt Touch Screens.
 # MicroResistors™ VITS Encyclopedia
 
+# VITS-OFFICAL STYLUS/UTENCIL
+www.thingiverse.com/thing:6210580
+
 ## Vibration Interrupt Touch Screen
 ## Ultra-Low-Power Quantitative Stepper Driver
 
